@@ -6,6 +6,16 @@ A mod for the ZX Spectrum Next of the 1983 Spectrum adventure Valhalla, by Legen
 
 You live among the gods and monsters of the North. They walk, trade, eat, fight and die whether you do something or not. Type what you want to do, or what somebody else should do for you. Six things with a name are hidden in Asgard, Midgard and Hell, and some ways open only to those who carry the right one.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Valhalla Enhancer](https://spun.nextbestnetwork.com/catalogue/uclco4). On a Next with SPUN:
+
+```
+.spun get uclco4
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/uclco4/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/valhalla](https://www.stalepixels.com/dev/spooge/valhalla/).
+
 ## Start it
 
 Open `Valhalla.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `Valhalla (299).tzx`, beside the NEX. Later runs need no network. You can also put the file there yourself. It must be 47944 bytes with CRC32 `C67A3699`. The program checks it at each start, and never writes over a file that is on the card.
