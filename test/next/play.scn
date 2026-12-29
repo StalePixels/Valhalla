@@ -1,0 +1,9 @@
+# The program with the tape on the card. $V_KEYS has the steps.
+put $V_NEX /val/Valhalla.nex
+put $V_TAPE /val/v.tzx
+autostart CD "/val"
+autostart MOVE "v.tzx" TO "Valhalla (299).tzx"
+autostart .nexload Valhalla.nex
+no-network
+mame -nothrottle
+keytiming 0.06 0.06 0.1

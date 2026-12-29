@@ -1,0 +1,12 @@
+show.c
+rows.c
+scene.c
+figures.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_transparency_set.c
+../../lib/gitinit2gameshit/src/layer2/sp_l2_320_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_attr5_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_4bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_seek.lst
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_read.lst
